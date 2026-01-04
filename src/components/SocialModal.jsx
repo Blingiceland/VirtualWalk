@@ -233,6 +233,21 @@ export default function SocialModal({ isOpen, onClose, user, language }) {
                             >
                                 Save Changes
                             </button>
+
+                            {/* Donation Button */}
+                            <div className="mt-6 pt-4 border-t border-slate-700">
+                                <p className="text-xs text-slate-500 text-center mb-3">
+                                    {language === 'is' ? 'Ef þér líkar appið, styrktu okkur!' : 'If you enjoy the app, support us!'}
+                                </p>
+                                <a
+                                    href="https://paypal.me/VirtualWalk"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="block w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-900 font-bold py-3 rounded-lg uppercase tracking-wider transition-all text-center shadow-lg"
+                                >
+                                    ☕ {language === 'is' ? 'Styrkja Verkefnið' : 'Support the Project'}
+                                </a>
+                            </div>
                         </div>
                     )}
                 </div>
